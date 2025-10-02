@@ -1,0 +1,58 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Environment files
+.env
+.env.local
+.env.*.local
+!.env.example
+
+# Vite / build caches
+.vite
+.vite/
+.cache
+.parcel-cache
+
+# Testing
+coverage/
+nyc_output/
+.vitest
+.jest
+
+# TypeScript
+*.tsbuildinfo
+
+# Misc caches and tools
+.eslintcache
+.pnp
+.pnp.js
+.cache-loader
+
+# OS
+Thumbs.db
+desktop.ini
+
+# Node REPL history
+.node_repl_history
